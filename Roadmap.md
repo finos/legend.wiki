@@ -35,5 +35,10 @@
 - [ ] Cube
 - [ ] Services
 - [x] Query
+- [x] Studio
+- [x] Engine
+- [x] SDLC
+- [x] PURE Language
+- [x] Shared
 
 
