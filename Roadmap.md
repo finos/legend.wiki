@@ -7,6 +7,11 @@
 - [x] Relational mapping to h2
 - [x] code generation of 5 different coding languages: JSON, JSON schema, Avro, Protobuf and Rosetta (ISDA CDM native language)
 
+# Studio Shared instance
+
+- [ ] Support connecting to flat data sources (e.g. csv)
+- [x] code generation of 5 different coding languages: JSON, JSON schema, Avro, Protobuf and Rosetta (ISDA CDM native language)
+
 # Relational Backends
 
 - [x] Legend supports H2 as in-memory backend for lightweight testing
@@ -30,3 +35,5 @@
 - [ ] Cube
 - [ ] Services
 - [x] Query
+
+
