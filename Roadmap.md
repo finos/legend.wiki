@@ -1,8 +1,8 @@
 # Studio
 
 - [ ] Support connecting to flat data sources (e.g. csv)
-- [ ] Mapping editor for relational connections
-- [ ] Relational mapping of Snowflake
+- [x] Mapping editor for relational connections
+- [x] Relational mapping of Snowflake
 - [x] Query capabilities of connected & mapped data
 - [x] Relational mapping to h2
 - [x] code generation of 5 different coding languages: JSON, JSON schema, Avro, Protobuf and Rosetta (ISDA CDM native language)
@@ -15,8 +15,8 @@
 # Relational Backends
 
 - [x] Legend supports H2 as in-memory backend for lightweight testing
-- [ ] Legend supports BigQuery as a relational backend
-- [ ] Legend supports Snowflake as a relational backend. Initially, Legend supports key pair authentication with static vault implementation 
+- [x] Legend supports BigQuery as a relational backend
+- [x] Legend supports Snowflake as a relational backend. Initially, Legend supports key pair authentication with static vault implementation 
 
 # SDLC
 
@@ -27,7 +27,6 @@
 
 - [ ] XML/XSD schema
 - [ ] Flat Data
-- [ ] Rosetta > PURE
 
 # Components
 
