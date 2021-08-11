@@ -13,6 +13,9 @@ The FINOS projects are organized as follows :
 | FINOS Project | Modeling Initiative | Gitlab.com Group/Project |
 | ------------- | ------------- | ------------- |
 | Financial Objects  | CDM  | https://gitlab.com/finosfoundation/legend/financial-objects/cdm 
+| Financial Objects  | CML Reference Data Project | https://gitlab.com/finosfoundation/legend/financial-objects/commodrefdata
+| Financial Objects | Product Control Common Template | https://gitlab.com/finosfoundation/legend/financial-objects/product-control-common-template
+| Financial Objects | Security Reference Data | https://gitlab.com/finosfoundation/legend/security-reference-data/currencyrefdata
 
 # Checkout Procedure
 
@@ -49,6 +52,9 @@ This means that they are now in read-only mode and users cannot push commits to 
 | FINOS Project | Modeling Initiative | gitlab.legend.finos.org Group/Project |
 | ------------- | ------------- | ------------- |
 | Financial Objects  | CDM  | https://gitlab.legend.finos.org/legend-pilot/cdm 
+| Financial Objects  | CML Reference Data Project | https://gitlab.legend.finos.org/legend-pilot/commodrefdata
+| Financial Objects | Product Control Common Template | https://gitlab.com/finosfoundation/legend/financial-objects/product-control-common-template
+| Financial Objects | Security Reference Data | https://gitlab.com/finosfoundation/legend/security-reference-data/currencyrefdata
 
 
 
