@@ -22,6 +22,8 @@ Users of the FINOS Legend instance should follow these instructions to verify th
 
 * Open the project, create or re-use an existing workspace, make a minor change and sync the workspace
 
+* Please contact help@finos.org in case you run into any errors/issues.
+
 # Expected Changes
 
 The following changes are expected as part of this migration : 
