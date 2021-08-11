@@ -58,8 +58,9 @@ This means that they are now in read-only mode and users cannot push commits to 
 | Financial Objects | Product Control Common Template | https://gitlab.legend.finos.org/financial-objects/product-control-common-template
 | Security Reference Data | Currency Reference Data | https://gitlab.legend.finos.org/legend-pilot/currencyrefdata
 
+# Other Changes 
 
-
+* The FINOS insights dashboard does not index gitlab.com as yet. https://insights.lfx.linuxfoundation.org/projects/finos-f/dashboard;subTab=technical 
 
 
 
