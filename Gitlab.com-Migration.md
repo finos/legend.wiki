@@ -43,7 +43,9 @@ The following changes are expected as part of this migration :
 
 If you have the same user id on gitlab.com and gitlab.legend.finos.org, workspaces created on gitlab.legend.finos.org will be automatically visible in the gitlab.com project.
 
-If you __do not have the same user id__, they will not be visible. Contact help@FINOS.org for assitance.
+If you __do not have the same user id__, they will not be visible. Contact help@FINOS.org for assistance.
+
+* Only the projects listed above have been migrated. Other projects such as personal/scratch projects have not been migrated.
 
 # Archived Legend Gitlab Projects 
 
