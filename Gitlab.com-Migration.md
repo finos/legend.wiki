@@ -21,6 +21,8 @@ The FINOS projects are organized as follows :
 
 Users of the FINOS Legend instance should follow these instructions to verify they are able to continue using the Legend Studio projects.
 
+* Clear cookies for the legend.finos.org domain. See https://support.google.com/chrome/answer/95647?hl=en&co=GENIE.Platform%3DDesktop#zippy=%2Cdelete-cookies-from-a-site 
+
 * Navigate to legend.finos.org/studio and accept the consent prompt 
 
 * Open the project, create or re-use an existing workspace, make a minor change and sync the workspace
