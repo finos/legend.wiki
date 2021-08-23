@@ -9,7 +9,8 @@ Yes, Legend supports common classes. See also question 1.a. Users can group comm
 This would be handled via the matches function in Legend PURE. It is not yet open sourced.
 
 ### Uniqueness constraint: Is there any existing function that can be used to implement the uniqueness constraint on a model parameter? Can you share an example of how it could be used? 
-[Pending]
+Constraint syntax: uniqueEmployee: $this.employee->size() == $this.employee->distinct()->size()
+[Pending link to showcase model]
 
 ### Re-usable constraints: How and where should I build reusable constraints to optimize the Modeling experience? For example, if all of my string properties are to be validated a certain way,  how do I create reusable functions & reuse them?
 Legend allows you to write constraints on classes that can be re-used. For example, if you  define the constraint on "Money" class that the quantity must be greater than zero, then that constraint is checked when you perform queries on top of the "Money" class.
