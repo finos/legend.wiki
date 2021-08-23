@@ -31,20 +31,20 @@ Yes, you have to be in the root class to be able to generate JSON Schema but as 
 ### Can data models be shared in a read-only format?
 Yes, this is supported but users need to be added to the underlying GitLab project for authorization. Sharing diagrams as an endpoint/url is not supported but the data model as a whole is.
 
-#Diagram
+# Diagram
 ### Does the diagram view support creating different colors or line formats to make the data model easier to read?
 Not yet, but we will likely add in the future.
 
 ### What improvements are planned for he Diagram view in Legend Studio?
 We just reworked the diagram editor. You now interact with the diagram more intuitively and can directly create property, class, inheritance relationship in the diagram. 
 
-#Model import/export
+# Model import/export
 ### Is their ability to export the list of attributes in a data model with their types, definitions etc.?
 Legend allows exporting to a number of formats such as JSON Schema, Protobuf & AVRO but CSV or XLS is not yet supported. 
 
 ### Does Legend support importing JSON schema?
 There are two formats supported by the Model Loader: Entity and Pure Protocol, JSON schemas are not currently fully supported (Legend team is working on it). Of the two, the Entity format is the most appropriate for model migration here since it is Pure agnostic and simpler. Examples of the Entity format may be created in Studio by selecting 'JSON' when viewing a model (in Forms mode), the result is wrapped in "content" element along with a "classifierPath".
 
-#Model-to-Model Mappings
+# Model-to-Model Mappings
 ### Can we define a mapping between multiple source models to one target data model?
 Yes, this is possible via the union operation. Please see example in the Legend showcase project (#4) [link to be added].
