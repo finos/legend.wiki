@@ -1,5 +1,5 @@
 # 1) Data Modeling
-## a. **Complex Data Types:** Does Legend support common complex data types that can be utilized by many models?
+### ## a. **Complex Data Types:** Does Legend support common complex data types that can be utilized by many models?
 Yes, Legend supports common complex data types. For  example, you can define a Money class that can be re-used by many models. How? Users can create a common project and depend on it (note: project dependencies are not yet fully open sourced).
 
 ## b. **Common Classes**: Does Legend support common classes that can be utilized by many models? 
