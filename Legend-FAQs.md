@@ -23,3 +23,5 @@ This is not supported. However, Legend does allow you to express this exclusivit
 
 ### What are some general best practices for setting up the project structure in Legend for larger organizations?
 This very much depends on how the organization wants to manage their data models. It may be recommended setting up projects along data domains with versioned dependencies between them. This facilitates change management. Legend supports workspaces for developers to implement features, but all changes are merged back to the master branch and releases are driven by the master.
+
+# Sharing of Data Models
