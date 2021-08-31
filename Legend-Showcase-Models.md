@@ -9,7 +9,7 @@
 * Express Covariance via constraints
 * Generic validations
 * Map multiple source models to 1 target model
-* fpml example into Legend
+* fpml example
 * JSON schema export
 * Implicit/Auto Mapping (re-use mappings in other contexts)
 * Enrich data attributes from multiple sources with functions 
