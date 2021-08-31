@@ -7,7 +7,7 @@
 - [x] Users can perform ad-hoc queries on top of data models mapped to a relational data base
 - [x] Users can spin-up an H2 test database to test mapping their data model to a relational database
 - [x] code generation of 5 different coding languages: JSON, JSON schema, Avro, Protobuf and Rosetta (ISDA CDM native language)
-- [x] Users can translate their data model in 5 different coding languages: JSON, JSON schema, Avro, Protobuf and Rosetta (ISDA CDM native language)
+- [x] Users can translate their data model in 4 different coding languages: JSON schema, Avro, Protobuf and Rosetta (ISDA CDM native language)
 
 # Studio FINOS Shared Instance Upgrades
 
