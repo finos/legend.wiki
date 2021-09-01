@@ -70,6 +70,7 @@ __Model Change Management__
 Demonstrates how Legend SDLC can be used to customize the Gitlab CI/CD experience. Also demonstrates how this integration can be used to enforce model constraints across Legend projects.
 
 __Project Dependencies__
+
 Demonstrates how to express dependencies between projects.
 
 🚧 : This is being actively developed. Check Legend roadmap for details. 
