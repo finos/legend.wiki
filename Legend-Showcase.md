@@ -12,9 +12,15 @@ Demonstrates basic Legend modeling functionality (classes, attributes, derived p
 __Model To Model Mapping__
 
 Demonstrates the use of model to to model mapping.
+* Project: https://gitlab.com/finosfoundation/legend/showcase/legend-showcase-project2
+  - Model To Model Example
+  - Mapping Test
+  - Service
+  - Project Structure 11.1 which will generate executable service jar 
 * TODO : Legend Studio Project 
 * TODO : This should include mapping multiple source models to 1 target model
 * TODO : Implicit/Auto Mapping (re-use mappings in other contexts)
+
 
 __Functions__
 
