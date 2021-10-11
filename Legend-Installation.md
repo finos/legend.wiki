@@ -6,9 +6,9 @@ As of this writing, the Legend Github modules do not offer specific guidelines o
 how you should run the Legend Docker images. While we have some installer scripts, these are meant for
 proofs of concept.
 
-Generally speaking, the following is an incomplete list of considerations for a production installation :
+The following is an incomplete list of considerations for a production installation :
 
-__Note: Please consult your organizations production infrastructur guidelines for the following.__
+__Note: Please consult your organizations production infrastructure guidelines for the following.__
 
 ### Gitlab
 
