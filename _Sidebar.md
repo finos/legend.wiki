@@ -1,2 +1,3 @@
-* [For Legend Users](https://github.com/finos/legend/wiki/Gitlab.com-Migration)
-* [For Legend Developers]
+* For Legend Users
+* For Legend Developers
+    * [Database Integration Tests](https://github.com/finos/legend/wiki/Database-Integration-Tests)
