@@ -25,3 +25,7 @@ See https://github.com/epsstan/legend-engine/blob/snowflake-integration-test/.gi
 These are tests that exercise various aspects of Legend's SQL generation capabilities. 
 
 TODO : vikask-gs to update this page with details.
+
+## Test Infrastructure Configuration
+
+Running the integration tests might require secrets and other configuration to be injected into the Github actions. FINOS/Legend admins can help set this up.
