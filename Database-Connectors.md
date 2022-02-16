@@ -12,11 +12,4 @@ See https://github.com/finos/legend-engine/blob/master/legend-engine-executionPl
 
 ## Authentication Flow Provider Configuration 
 
-The current implementation of the flow provider uses a global System property to inject the flow provider into the system. 
-
-This is temporary and is being replaced with an API that allows the system (PlanExecutor) to be wired with a flow provider.
-
-See https://github.com/finos/legend-engine/pull/495 
-
-See https://github.com/finos/legend-sdlc/pull/348 
-
+See https://github.com/finos/legend/wiki/Plan-Executor-Configuration for how the plan executor can be configured with a flow provider.
