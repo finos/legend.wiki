@@ -2,7 +2,8 @@
 
 This document lists the integration tests run against various supported databases. 
 
-| Database        | Status      |
-| -----------     | ----------- |
-| Snowflake       | ![Snowflake Integration Tests](https://github.com/finos/legend-engine/workflows/Database%20Snowflake%20Integration%20Tests/badge.svg)(https://github.com/finos/legend-engine/actions/workflows/database-databricks-integration-test.yml?query=branch%3Amaster)|     | MS SQL Server   | ![MSSQLServer Integration Tests](https://github.com/finos/legend-engine/workflows/Database%20MSSQLServer%20Integration%20Tests/badge.svg)       |
-| Databricks   | ![Databricks Integration Tests](https://github.com/finos/legend-engine/workflows/Database%20Databricks%20Integration%20Tests/badge.svg)|
+| Database        | Status      | Workflow |
+| -----------     | ----------- | -------- |
+| Snowflake       | ![Snowflake Integration Tests](https://github.com/finos/legend-engine/workflows/Database%20Snowflake%20Integration%20Tests/badge.svg) | [Github Workflow](https://github.com/finos/legend-engine/actions/workflows/database-snowflake-integration-test.yml?query=branch%3Amaster) | 
+| MS SQL Server   | ![MSSQLServer Integration Tests](https://github.com/finos/legend-engine/workflows/Database%20MSSQLServer%20Integration%20Tests/badge.svg) | [Github Workflow](https://github.com/finos/legend-engine/actions/workflows/database-mssqlserver-integration-test.yml?query=branch%3Amaster) | 
+| Databricks   | ![Databricks Integration Tests](https://github.com/finos/legend-engine/workflows/Database%20Databricks%20Integration%20Tests/badge.svg)| [Github Workflow](https://github.com/finos/legend-engine/actions/workflows/database-databricks-integration-test.yml?query=branch%3Amaster) | 
