@@ -1,5 +1,3 @@
-# Database Integration Tests Dashboard
-
 This document lists the integration tests run against various supported databases. 
 
 | Database        | Status      | Workflow |
