@@ -41,6 +41,8 @@ should return a response like
 ```
 ## 5. Run existing tests
 Add a ```go``` function to ```welcome.pure``` 
+
+Each database type has a top level "test runner" function which collects various test functions and executes them with a particular database type.
 ```
 function go():Any[*]
 {
@@ -48,3 +50,17 @@ function go():Any[*]
 }
 ```
 Hit ```F9``` to run the tests. Test summary statistics are printed in the ```console``` pane
+
+## 6. Using the light IDE, add a new test 
+```
+function <<dbTest.Test>> meta::relational::tests::dbSpecificTests::sqlQueryTests::dynaFunctions::numeric::testFloor2(config:DbTestConfig[1]):String[0..1]
+{
+  let dynaFunc = ^DynaFunction(name='floor', parameters=[^Literal(value= 5.4)]);
+  let expected = ^Literal(value=5);
+  runDynaFunctionDatabaseTest($dynaFunc, $expected, $config);
+}
+```
+## 7. Re-run the tests
+Rinse and repeat
+
+## 8. Commit the tests and submit a PR
