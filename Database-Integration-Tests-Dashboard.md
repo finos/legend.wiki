@@ -15,4 +15,4 @@ These are tests being developed. They are most likely not running against the ma
 
 | Database        | Status      | Workflow |
 | -----------     | ----------- | -------- |
-| Redshift| ![Redshift Integration Tests](https://github.com/finos/legend-engine/workflows/Database%20Redshift%20Integration%20Tests/badge.svg)| [Github Workflow](https://github.com/epsstan/legend-engine/actions/workflows/database-redshift-integration-test.yml?query=branch%3Amaster) | 
+| Redshift| ![Redshift Integration Tests](https://github.com/epsstan/legend-engine/workflows/Database%20Redshift%20Integration%20Tests/badge.svg)| [Github Workflow](https://github.com/epsstan/legend-engine/actions/workflows/database-redshift-integration-test.yml?query=branch%3Amaster) | 
