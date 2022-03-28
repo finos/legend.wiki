@@ -13,7 +13,7 @@ These are tests that are run from the main/master legend repos.
 
 # Works In Progress
 
-These are tests being developed. They are most likely __not__ run from the main/master repo. 
+__These are tests being developed. They are most likely NOT run from the main/master repo.__
 
 | Database        | Status      | Workflow |
 | -----------     | ----------- | -------- |
