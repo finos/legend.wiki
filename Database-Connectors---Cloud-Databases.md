@@ -18,3 +18,10 @@ Legend can connect to Databricks using an API token.
 ## Snowflake 
 Legend can connect to Snowflake using a private keys sourced from a "credential" vault.
 
+# Supported Features 
+Not all Legend features are supported on all the supported databases. This is due to differences in SQL dialects, features supported by the database etc.
+
+Consult the following dashboards for supported features :
+* Connectivity / Authentication 
+* Legend Database Feature Support : TODO - Coming soon (@pratekgarg-gs)
+
