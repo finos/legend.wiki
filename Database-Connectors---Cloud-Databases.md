@@ -22,6 +22,6 @@ Legend can connect to Snowflake using a private keys sourced from a "credential"
 Not all Legend features are supported on all the supported databases. This is due to differences in SQL dialects, features supported by the database etc.
 
 Consult the following dashboards for supported features :
-* Connectivity / Authentication 
+* Connectivity / Authentication : https://github.com/finos/legend/wiki/Database-Integration-Tests-Dashboard
 * Legend Database Feature Support : TODO - Coming soon (@pratekgarg-gs)
 
