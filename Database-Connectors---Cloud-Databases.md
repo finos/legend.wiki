@@ -6,7 +6,7 @@ Support for various cloud databases/dataservices is being gradually added to Leg
 ## GCP / BigQuery 
 Legend can connect to BigQuery using GCP Application Default Credentials. 
 
-###Limitations
+#### Limitations
 * The use of GCP Application Default Credentials requires that the Legend server (or code that uses Legend) runs in a GCP environment.
 * Legend uses the Simba JDBC Driver which is not open source. Legend users will have to include this driver in the CLASSPATH at runtime.
 
