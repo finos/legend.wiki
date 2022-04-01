@@ -1,4 +1,6 @@
 Support for various cloud databases/dataservices is being gradually added to Legend. 
+- [Supported Databases](#supported-databases)
+- [Supported Features](#supported-features)
 
 # Supported Databases
 ## GCP / BigQuery 
@@ -14,6 +16,7 @@ Legend can connect to Redshift using a user/password sourced from a "credential"
 
 ## Databricks 
 Legend can connect to Databricks using an API token.
+    * Legend uses the Simba JDBC Driver which is not open source. Legend users will have to include this driver in the CLASSPATH at runtime.
 
 ## Snowflake 
 Legend can connect to Snowflake using a private keys sourced from a "credential" vault.
