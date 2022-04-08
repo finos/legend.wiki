@@ -13,7 +13,7 @@ These are tests that are run from the main/master legend repos.
 | Redshift| ![Redshift Integration Tests](https://github.com/finos/legend-engine/workflows/Database%20Redshift%20Integration%20Tests/badge.svg)| [Github Workflow](https://github.com/finos/legend-engine/actions/workflows/database-redshift-integration-test.yml?query=branch%3Amaster) | 
 
 
-[![Snowflake Integration Tests](https://github.com/finos/legend-engine/workflows/Snowflake%20Integration%20Tests/badge.svg)](https://github.com/finos/legend-engine/actions/workflows/database-snowflake-integration-test.yml?query=branch%3Amaster)
+[![Snowflake Integration Tests](https://github.com/finos/legend-engine/workflows/Database%20Snowflake%20Integration%20Tests/badge.svg)](https://github.com/finos/legend-engine/actions/workflows/database-snowflake-integration-test.yml?query=branch%3Amaster)
 
 [![Redshift Integration Tests](https://github.com/finos/legend-engine/workflows/Database%20Redshift%20Integration%20Tests/badge.svg)](https://github.com/finos/legend-engine/actions/workflows/database-redshift-integration-test.yml?query=branch%3Amaster)
 
