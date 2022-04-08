@@ -21,6 +21,9 @@ These are tests that are run from the main/master legend repos.
 
 [![Databricks Integration Tests](https://github.com/finos/legend-engine/workflows/Database%20Databricks%20Integration%20Tests/badge.svg)](https://github.com/finos/legend-engine/actions/workflows/database-databricks-integration-test.yml?query=branch%3Amaster)
 
+[![Redshift Integration Tests](https://github.com/finos/legend-engine/workflows/Database%20Redshift%20Integration%20Tests/badge.svg)](https://github.com/finos/legend-engine/actions/workflows/database-redshift-integration-test.yml?query=branch%3Amaster) 
+
+
 
 # Works In Progress
 
