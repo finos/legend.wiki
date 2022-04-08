@@ -17,6 +17,8 @@ These are tests that are run from the main/master legend repos.
 
 [![Redshift Integration Tests](https://github.com/finos/legend-engine/workflows/Database%20Redshift%20Integration%20Tests/badge.svg)](https://github.com/finos/legend-engine/actions/workflows/database-redshift-integration-test.yml?query=branch%3Amaster)
 
+[![MSSQLServer Integration Tests](https://github.com/finos/legend-engine/workflows/Database%20MSSQLServer%20Integration%20Tests/badge.svg)](https://github.com/finos/legend-engine/actions/workflows/database-mssqlserver-integration-test.yml?query=branch%3Amaster)
+
 
 
 # Works In Progress
