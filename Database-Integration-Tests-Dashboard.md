@@ -14,7 +14,13 @@ These are tests that are run from the main/master legend repos.
 
 [![FINOS - Incubating](https://cdn.jsdelivr.net/gh/finos/contrib-toolbox@master/images/badge-incubating.svg)](https://finosfoundation.atlassian.net/wiki/display/FINOS/Incubating)
 
+[![Redshift Integration Tests](https://github.com/finos/legend-engine/workflows/Database%20Redshift%20Integration%20Tests/badge.svg) |(https://finosfoundation.atlassian.net/wiki/display/FINOS/Incubating)
+
+
+
 # Works In Progress
+
+
 
 __These are tests being developed. They are most likely NOT run from the main/master repo.__
 
