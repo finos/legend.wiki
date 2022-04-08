@@ -13,12 +13,7 @@ These are tests that are run from the main/master legend repos.
 [![Databricks Integration Tests](https://github.com/finos/legend-engine/workflows/Database%20Databricks%20Integration%20Tests/badge.svg)](https://github.com/finos/legend-engine/actions/workflows/database-databricks-integration-test.yml?query=branch%3Amaster)
 
 [![BigQuery Integration Tests](https://github.com/finos/legend-engine/workflows/Database%20BigQuery%20Integration%20Tests/badge.svg)](https://github.com/finos/legend-engine/actions/workflows/database-bigquery-integration-test.yml?query=branch%3Amaster)
+
 # Works In Progress
 
-
-
 __These are tests being developed. They are most likely NOT run from the main/master repo.__
-
-| Database        | Status      | Workflow |
-| -----------     | ----------- | -------- |
-| Databricks   | ![Databricks Integration Tests](https://github.com/epsstan/legend-engine/workflows/Database%20Databricks%20Integration%20Tests/badge.svg)| [Github Workflow](https://github.com/epsstan/legend-engine/actions/workflows/database-databricks-integration-test.yml?query=branch%3Amaster) | 
