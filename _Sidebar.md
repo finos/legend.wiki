@@ -1,4 +1,5 @@
 * For Legend Users
+    * [Legend Showcase](https://github.com/finos/legend/wiki/Legend-Showcase)
 * For Legend Developers / Developer Tools
     * [Database Integration Tests Dashboard](https://github.com/finos/legend/wiki/Database-Integration-Tests-Dashboard)
 * For Legend Developers / Developer Docs 
