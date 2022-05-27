@@ -1,3 +1,57 @@
+# Adding a new dyna function 
+
+Add a class property
+```
+Class meta::relational::tests::mapping::sqlFunction::model::domain::SqlFunctionDemo
+{
+  ... other properties
+  myCustomValue: Integer[1]
+}
+```
+Add a mapping - Map myCustomValue to a dyna function myCustomSQLFunction that will be invoked with a float and int
+```
+Mapping meta::relational::tests::mapping::sqlFunction::model::mapping::testMapping
+(
+    SqlFunctionDemo: Relational
+    {
+       scope([myDB] dataTable)
+       (
+          ... other mappings
+          myCustomValue: myCustomSQLFunction(float1, int1)
+       )
+
+    }
+```
+
+Implement the dyna function 
+
+During SQL generation, we map the ```myCustomSQLFunction``` dyna function to a SQL function ```my_custom_function`` with the appropriate params.
+```
+function <<access.private>> meta::relational::functions::sqlQueryToString::getDynaFunctionMappings(dbType:DatabaseType[1]):meta::pure::metamodel::function::Function<{DynaFunction[1], GenerationState[1]->DynaFunctionToSql[1]}>[1]
+{
+   // ... code 
+    
+   let dispatch = $dbType->createDynafunctionMap([
+      forDynafunction('myCustomSQLFunction',   [ choice(DatabaseType.H2,  $allStates,  ^ToSql(format='my_custom_function(%s, %s)'))]),
+
+   // ... more code
+}
+```
+Finally, use the function
+```
+function <<test.Test>> meta::relational::tests::mapping::sqlFunction::custom::testProject():Boolean[1]
+{
+    let result = meta::relational::functions::sqlstring::toSQLString(
+        |SqlFunctionDemo.all()->project([s | $s.myCustomValue ], ['mycustomfunction']), 
+        testMapping, 
+        meta::relational::runtime::DatabaseType.H2,
+        meta::pure::router::extension::defaultRelationalExtensions());
+    assertEq('select my_custom_function("root".float1, "root".int1) as "mycustomfunction" from dataTable as "root"', $result);
+    //let result = execute(|SqlFunctionDemo.all()->project([s | $s.myCustomValue ], ['mycustomfunction']), testMapping, testDataTypeMappingRuntime(), meta::pure::router::extension::defaultRelationalExtensions());
+}
+```
+
+# Patch 
 ```
 diff --git a/legend-engine-xt-relationalStore-pure/src/main/resources/core_relational/relational/sqlQueryToString/SQLQueryToString.pure b/legend-engine-xt-relationalStore-pure/src/main/resources/core_relational/relational/sqlQueryToString/SQLQueryToString.pure
 index 297b03d4..0676f610 100644
