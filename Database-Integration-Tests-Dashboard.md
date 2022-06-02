@@ -4,8 +4,6 @@ A summary of various database integration tests.
 
 These are tests that are run from the main/master legend repos. 
 
-A summary of various database integration tests.
-
 | Connection Protocol | SQL Generation |
 |---------------------|----------------|
 |[![Snowflake connection](https://github.com/finos/legend-engine/workflows/Database%20Snowflake%20Integration%20Tests/badge.svg)](https://github.com/finos/legend-engine/actions/workflows/database-snowflake-integration-test.yml?query=branch%3Amaster)|[![Snowflake sql generation](https://github.com/finos/legend-engine/workflows/Database%20Snowflake%20SQL%20Generation%20Integration%20Tests/badge.svg)](https://github.com/finos/legend-engine/actions/workflows/database-snowflake-sql-generation-integration-test.yml?query=branch%3Amaster)|
