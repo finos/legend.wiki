@@ -4,15 +4,15 @@ A summary of various database integration tests.
 
 These are tests that are run from the main/master legend repos. 
 
-[![Snowflake Integration Tests](https://github.com/finos/legend-engine/workflows/Database%20Snowflake%20Integration%20Tests/badge.svg)](https://github.com/finos/legend-engine/actions/workflows/database-snowflake-integration-test.yml?query=branch%3Amaster)
+A summary of various database integration tests.
 
-[![Redshift Integration Tests](https://github.com/finos/legend-engine/workflows/Database%20Redshift%20Integration%20Tests/badge.svg)](https://github.com/finos/legend-engine/actions/workflows/database-redshift-integration-test.yml?query=branch%3Amaster)
-
-[![MSSQLServer Integration Tests](https://github.com/finos/legend-engine/workflows/Database%20MSSQLServer%20Integration%20Tests/badge.svg)](https://github.com/finos/legend-engine/actions/workflows/database-mssqlserver-integration-test.yml?query=branch%3Amaster)
-
-[![Databricks Integration Tests](https://github.com/finos/legend-engine/workflows/Database%20Databricks%20Integration%20Tests/badge.svg)](https://github.com/finos/legend-engine/actions/workflows/database-databricks-integration-test.yml?query=branch%3Amaster)
-
-[![BigQuery Integration Tests](https://github.com/finos/legend-engine/workflows/Database%20BigQuery%20Integration%20Tests/badge.svg)](https://github.com/finos/legend-engine/actions/workflows/database-bigquery-integration-test.yml?query=branch%3Amaster)
+| Database | Connection Protocol | SQL Generation |
+|----------|---------------------|----------------|
+Snowflake|[![](https://img.shields.io/github/workflow/status/finos/legend-engine/Database%20Snowflake%20Integration%20Tests)](https://img.shields.io/github/workflow/status/finos/legend-engine/Database%20Snowflake%20Integration%20Tests) | TODO
+Redshift|[![](https://img.shields.io/github/workflow/status/finos/legend-engine/Database%20Redshift%20Integration%20Tests)](https://img.shields.io/github/workflow/status/finos/legend-engine/Database%20Redshift%20Integration%20Tests) | TODO
+Databricks|[![](https://img.shields.io/github/workflow/status/finos/legend-engine/Database%20Databricks%20Integration%20Tests)](https://img.shields.io/github/workflow/status/finos/legend-engine/Database%20Databricks%20Integration%20Tests) | TODO
+BigQuery|[![](https://img.shields.io/github/workflow/status/finos/legend-engine/Database%20BigQuery%20Integration%20Tests)](https://img.shields.io/github/workflow/status/finos/legend-engine/Database%20BigQuery%20Integration%20Tests) | TODO
+MSSQLServer|[![](https://img.shields.io/github/workflow/status/finos/legend-engine/Database%20MSSQLServer%20Integration%20Tests)](https://img.shields.io/github/workflow/status/finos/legend-engine/Database%20MSSQLServer%20Integration%20Tests) | TODO
 
 # Works In Progress
 
