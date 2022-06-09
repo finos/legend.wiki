@@ -6,6 +6,8 @@ Demonstrates basic Legend modeling functionality (classes, attributes, derived p
 
 See https://legend.finos.org/studio/-/view/UAT-28982479 
 
+__Relational Showcase__
+
 __Service Execution Jar__
 
 See https://github.com/finos/legend/tree/service-exec-jar-example/examples/service-execution-jar 
