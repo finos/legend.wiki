@@ -13,6 +13,9 @@
 ## Release workflow 
 * Project owners merge the PR to master and cut a release 
 
+# Review Criteria 
+TODO
+
 # Automation TODOs
 * Can we enforce a set of basic labels ?
 * Add PR template to capture additional detail. See https://github.com/finos/legend-studio/blob/master/.github/PULL_REQUEST_TEMPLATE.md 
