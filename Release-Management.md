@@ -25,10 +25,10 @@ __Library Dependencies__
 * Are these dependencies safe wrto OSS licensing ?
 * Does the platform already use a different library for the same function. For e.g we use Junit but a PR adds TestNg as a test dependency ?
 
-__Testing __
+__Testing__
 * Does the PR have sufficient tests ?
 
-__Database Connectors __
+__Database Connectors__
 * TODOs
 
 __Pure Protocol Change__
