@@ -1,3 +1,5 @@
+# Legend Pure 
+See https://github.com/finos/legend/wiki/Release-Management---Legend-Pure
 # Legend (Engine) Release Workflow
 
 ## Contributor workflow
