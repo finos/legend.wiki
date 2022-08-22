@@ -22,7 +22,7 @@
     * legend-depot
 
 ## Reviewer workflow - dashboard
-* Reviewers move PRs into the "Legend : Release Management" project dashboard : https://github.com/orgs/finos/projects/37/views/1 
+* Reviewers move PRs into the "Legend : Release Management" project dashboard : https://github.com/orgs/finos/projects/37/views/2
 * See CODEOWNERS for the list of reviewers https://github.com/finos/legend-engine/blob/master/CODEOWNERS
 * (In the future PRs which meet certain criteria will be automatically moved into the project dashboard)
 * Reviewers complete the review and when the review cycle is complete, move the PR to a "Ready For Release" state 
