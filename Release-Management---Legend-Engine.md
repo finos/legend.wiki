@@ -23,16 +23,6 @@
 # Contribution Guidelines 
 See https://github.com/finos/legend/wiki/Release-Management----Legend-Engine---Coding-Guidelines
 
-__Pure Protocol Change__
-* TODOs 
-
-__Multi project changes__
-* Does the PR require changes to other legend projects ? If yes, does the PR clearly mention the dependencies ?
-* Can each of the affected projects be patched piecemeal or does this require a co-ordinated change ? Is the release plan included in the PR ? 
-
-# Release Tips 
-* The Maven central UI does not show versions that have just been released. Use this URL instead https://repo1.maven.org/maven2/org/finos/legend/engine/legend-engine/3.13.0/ 
-
 # Automation TODOs
 * Can we enforce a set of basic labels ?
 * Add PR template to capture additional detail. See https://github.com/finos/legend-studio/blob/master/.github/PULL_REQUEST_TEMPLATE.md 
