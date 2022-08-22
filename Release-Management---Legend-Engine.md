@@ -2,14 +2,14 @@
 * legend-engine is the workhorse of the Legend ecosystem. A change to this project generally tends to impact other Legend projects
 
 # Contributor workflow
-* Contributors submit PRs for review
+* Contributors submit PRs for review. See contribution guidelines below.
 * PRs should be labelled appropriately (e.g feature, bug fix, protocol release) 
 * PRs should provide additional detail such as whether the PR is backwards compatible, requires release of another Legend project etc 
 * For now, reach out to legend-engine/CODEOWNERs to get your PRs reviewed and merged
 * (Eventually we can auto assign or have a process for assigning reviewers)
 
 ## Reviewer workflow 
-* Reviewers review and merge PRs
+* Reviewers review and merge PRs. Where automated controls (like mvn enforcer/checkstyle) do not exist, reviewers are expected to verify that the PR conforms to the contribution guidelines.
 * Reviewers are encouraged to review and merge PRs as soon as possible
 * But some PRs might not be able to avoid a backwards incompatible change or by necessity introduce a change that impacts other Legend projects. If you merging such a change, you are responsible for coordinating the merging and (potentially) release of other Legend projects with the maintainers of the impacted projects
 
@@ -20,23 +20,8 @@
 * (In the future PRs which meet certain criteria will be automatically moved into the project dashboard)
 * Reviewers complete the review and when the review cycle is complete, move the PR to a "Ready For Release" state 
 
-# Review Criteria 
-__Backwards Compatibility__
-* Does the PR introduce a change that's backwards compatible ? 
-    * Yes : How is the backwards compatibility ensured ?
-    * No : What is the migration procedure ? Is the migration procedure part of the PR ?
-* Backwards compatibility does not just apply to APIs. It also applies to things like server configuration ?
-
-__Library Dependencies__
-* Does the PR introduce new library dependencies ? 
-* Are these dependencies safe wrto OSS licensing ?
-* Does the platform already use a different library for the same function. For e.g we use Junit but a PR adds TestNg as a test dependency ?
-
-__Testing__
-* Does the PR have sufficient tests ?
-
-__Database Connectors__
-* TODOs
+# Contribution Guidelines 
+See https://github.com/finos/legend/wiki/Release-Management----Legend-Engine---Coding-Guidelines
 
 __Pure Protocol Change__
 * TODOs 
