@@ -11,7 +11,7 @@
 ## Reviewer workflow 
 * Reviewers review and merge PRs. Where automated controls (like mvn enforcer/checkstyle) do not exist, reviewers are expected to verify that the PR conforms to the contribution guidelines.
 * Reviewers are encouraged to review and merge PRs as soon as possible
-* But some PRs might not be able to avoid a backwards incompatible change or by necessity introduce a change that impacts other Legend projects. If you merging such a change, you are responsible for coordinating the merging and (potentially) release of other Legend projects with the maintainers of the impacted projects
+* But some PRs might not be able to avoid a backwards incompatible change or by necessity introduce a change that impacts other Legend projects. If you are merging such a change, you are responsible for coordinating the merging and (potentially) release of other Legend projects with the maintainers of the impacted projects
 
 ## Release workflow 
 * A release of legend-engine requires tagging, building and publishing binaries to Maven Central and Docker Hub
