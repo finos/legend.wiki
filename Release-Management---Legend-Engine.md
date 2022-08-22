@@ -1,18 +1,24 @@
-# Legend (Engine) Release Workflow
+# Overview 
+* legend-engine is the workhorse of the Legend ecosystem. A change to this project generally tends to impact other Legend projects
 
-## Contributor workflow
+# Contributor workflow
 * Contributors submit PRs for review
 * PRs should be labelled appropriately (e.g feature, bug fix, protocol release) 
-* PRs should provide additional detail such as whether the PR is backwards compatible, requires release of another Legend component etc 
+* PRs should provide additional detail such as whether the PR is backwards compatible, requires release of another Legend project etc 
+* For now, reach out to legend-engine/CODEOWNERs to get your PRs reviewed and merged
+* (Eventually we can auto assign or have a process for assigning reviewers)
 
 ## Reviewer workflow 
+* Reviewers review and merge PRs
+* Reviewers are encouraged to review and merge PRs as soon as possible
+* But some PRs might not be able to avoid a backwards incompatible change or by necessity introduce a change that impacts other Legend projects. If you merging such a change, you are responsible for coordinating the merging and (potentially) release of other Legend projects with the maintainers of the impacted projects
+
+## Release workflow 
+* Project owners merge the PR to master and cut a release 
 * Reviewers move PRs into the "Legend : Release Management" project dashboard : https://github.com/orgs/finos/projects/37/views/1 
 * See CODEOWNERS for the list of reviewers https://github.com/finos/legend-engine/blob/master/CODEOWNERS
 * (In the future PRs which meet certain criteria will be automatically moved into the project dashboard)
 * Reviewers complete the review and when the review cycle is complete, move the PR to a "Ready For Release" state 
-
-## Release workflow 
-* Project owners merge the PR to master and cut a release 
 
 # Review Criteria 
 __Backwards Compatibility__
