@@ -21,11 +21,11 @@
     * legend-sdlc
     * legend-depot
 
-## Reviewer workflow - dashboard
-* Reviewers move PRs into the "Legend : Release Management" project dashboard : https://github.com/orgs/finos/projects/37/views/2
-* See CODEOWNERS for the list of reviewers https://github.com/finos/legend-engine/blob/master/CODEOWNERS
-* (In the future PRs which meet certain criteria will be automatically moved into the project dashboard)
-* Reviewers complete the review and when the review cycle is complete, move the PR to a "Ready For Release" state 
+## Reviewer workflow - Project dashboard
+* This is a WIP "Github Projects Board" to try and organize PRs to enable reviewers to get both a local (project) and global (across projects) of PRs. 
+* https://github.com/orgs/finos/projects/37/views/2 
+* The board is writable by only legend-engine-maintainers. Everyone else has read access. 
+* For now PRs need to be added to the board by hand. This can be automated. See https://github.com/itchysats/itchysats/pull/1383 
 
 # Contribution Guidelines 
 See https://github.com/finos/legend/wiki/Release-Management----Legend-Engine---Coding-Guidelines
