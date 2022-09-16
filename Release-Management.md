@@ -23,3 +23,6 @@ See https://github.com/finos/legend/wiki/Release-Management---Legend-Engine
 # Secrets
 Various Gtihub actions uses credentials and other sensitive material. Add this material as a secret requires admin privileges on the project and needs to be co-ordinated with legend-maintainers or legend-XXX-maintainers
 
+# Release Tips 
+
+
