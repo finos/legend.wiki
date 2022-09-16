@@ -25,4 +25,4 @@ Various Gtihub actions uses credentials and other sensitive material. Add this m
 
 # Release Tips 
 
-
+* https://github.com/finos/legend/wiki/Release-Management----Release-Tips
