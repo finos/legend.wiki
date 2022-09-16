@@ -1,8 +1,12 @@
 # Overview
 This is a collection of various guides relevant to managing release of various Legend projects. Some of this will eventually be moved into the relevant projects. 
 
-# Work In Progress 
-The Legend projects are actively being refactored to enable a smoother contribution and release workflow. Build process, release process etc are actively being changed. 
+```
+Work In Progress : 
+
+The Legend projects are actively being refactored to enable a smoother contribution and release workflow. 
+Build process, release process etc are actively being changed. 
+```
 
 Please consult these guides for project specific information. And if the guides are unclear, please open issues/PRs in the projects directly. 
 
