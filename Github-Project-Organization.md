@@ -1,6 +1,25 @@
-# Automation TODOs
-* Can we enforce a set of basic labels ?
-* Add PR template to capture additional detail. See https://github.com/finos/legend-studio/blob/master/.github/PULL_REQUEST_TEMPLATE.md 
-* Automate addition of PRs into dashboard. @akphi suggests we try https://github.com/itchysats/itchysats/pull/1383 
-* Auto close PRs that are in draft for more than x days
-* Auto close PRs that have been inactive for more than x days
+# Overview 
+
+This doc is a proposal for re-organizing the various Legend Github projects.
+
+# Motivation 
+
+The Legend Github projects are growing rapidly in terms of new features and modules. This growth now poses a few challenges for the Legend developer community.
+* __Cognitive load__ - Some projects like legend-engine house code for both the core functionality, but also code for various "extensions". Clean separation between "core" and "extensions" will make it easy for contributors to add new code to the platform.
+* __Build/Release__ - Some projects like legend-engine are big enough that a build takes about 2 hours to complete. In addition, the number of artifacts being published from this project is causing issues with deploying to Maven central etc. Smaller projects will provide alleviate some of these issues.
+* __Ownership__ - We want to Legend to integrate with other OSS projects, vendors, platforms etc. However, not all of these integrations can be supported by the "core Legend team". In the long run we want a set of core APIs/interfaces/extension points supported by the "core Legend team", with implementations of various extensions supported by the authors of these extensions. We need a project structure that clarifies the ownership model.
+
+# Proposed (Re)organization 
+We propose that the Github projects be organized as follows.
+
+## Core Projects ##
+'Core' projects are housed under a dedicated Github organization. 
+
+Current  : All projects are under the __github.com/finos__ organization.
+Proposed : Core projects move to a new organization __github.com/finos/legend__
+
+## Extension Projects ##
+Projects that integrate with Legend and/or provide other capabilities (like installers, connectors etc) are housed under a dedicated Github organization.
+
+Current  : All projects are under the __github.com/finos__ organization.
+Proposed : Core projects move to a new organization __github.com/finos/legend-community__
