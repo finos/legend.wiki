@@ -24,4 +24,9 @@ Projects that integrate with Legend and/or provide other capabilities (like inst
 * Current  : All projects are under the __github.com/finos__ organization.
 * Proposed : Core projects move to a new organization __github.com/finos/legend-community__
 
+## Affected Projects 
+* legend, legend-engine, legend-sdlc, legend-studio, legend-shared, legend-depot move from the finos org to the finos/legend org
+* legend-community-databricks, and legend-juju (and friends) move from the finos org to the finos/legend-community org 
+
+
 
