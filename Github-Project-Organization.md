@@ -15,11 +15,11 @@ We propose that the Github projects be organized as follows.
 ## Core Projects ##
 'Core' projects are housed under a dedicated Github organization. 
 
-Current  : All projects are under the __github.com/finos__ organization.
-Proposed : Core projects move to a new organization __github.com/finos/legend__
+* Current  : All projects are under the __github.com/finos__ organization.
+* Proposed : Core projects move to a new organization __github.com/finos/legend__
 
 ## Extension Projects ##
 Projects that integrate with Legend and/or provide other capabilities (like installers, connectors etc) are housed under a dedicated Github organization.
 
-Current  : All projects are under the __github.com/finos__ organization.
-Proposed : Core projects move to a new organization __github.com/finos/legend-community__
+* Current  : All projects are under the __github.com/finos__ organization.
+* Proposed : Core projects move to a new organization __github.com/finos/legend-community__
