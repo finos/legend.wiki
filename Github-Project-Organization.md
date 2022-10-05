@@ -23,3 +23,5 @@ Projects that integrate with Legend and/or provide other capabilities (like inst
 
 * Current  : All projects are under the __github.com/finos__ organization.
 * Proposed : Core projects move to a new organization __github.com/finos/legend-community__
+
+
