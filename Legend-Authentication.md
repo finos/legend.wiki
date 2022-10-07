@@ -1,8 +1,7 @@
 # Overview 
 This doc is a proposal for refactoring the Legend metamodel (and related impl detail) wrto authentication.
 
-Table of Contents  
-[Current Challenges](#challenges)  
+* [Current Challenges](#challenges)  
 
 <a name="challenges"/>
 
