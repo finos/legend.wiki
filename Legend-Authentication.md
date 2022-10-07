@@ -38,3 +38,7 @@ Authentication requires that "user" present one/more "credentials". Credentials 
 To complete authentication, credentials have to be presented to the target system using some protocol. E.g add credentials to a JDBC properties object, create a file on disk that can be read by the ODBC driver, add a HTTP header with a bearer token etc.
 
 While the authentication protocol by itself is very data source specific, the credential acquisition is more general and can be reused.
+
+<a name="proposal"/>
+
+# Proposal
