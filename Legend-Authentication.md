@@ -3,6 +3,8 @@ This doc is a proposal for refactoring the Legend metamodel (and related impl de
 
 * [Current Challenges](#challenges)  
 * [Proposal](#proposal)  
+* [Implementation Considerations](#considerations)  
+* [Implementation Sketches](#sketches)  
 
 <a name="challenges"/>
 
@@ -43,3 +45,19 @@ While the authentication protocol by itself is very data source specific, the cr
 <a name="proposal"/>
 
 # Proposal
+1. Identify a grammar to consistently describe credential acquisition
+2. Identify a grammar to consistently describe credential acquisition in the context of a connection
+3. Define metamodels for 1 and 2. Add Maven modules to legend-engine for 1 and 2
+4. Implement reusable credential acquisition code and add to legend-engine as a Maven module.
+
+<a name="considerations"/>
+
+# Implementation Considerations
+* We might not find the perfect abstraction. Very specific authn impls should be housed where they are used.
+* Authn is relatively heavy in terms of Java library dependencies. How can we prevent these dependencies from leaking all over the place ? For e.g should we shade/relocate all third party dependencies ?
+* Other projects that use Legend need to be able to extend credential acquisition behavior. At the minimum they should be able to define and load their own implementations.
+
+<a name="sketch"/>
+
+# Implementation Sketches
+A few sketches.
