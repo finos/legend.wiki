@@ -1,6 +1,10 @@
 # Overview 
 This doc is a proposal for refactoring the Legend metamodel (and related impl detail) wrto authentication.
 
+Table of Contents  
+[Current Challenges](#challenges)  
+
+<a name="challenges"/>
 # Current Challenges 
 * __Many ways to do the same thing__ - A concept can be described in many ways. This increases cognitive load for users and also duplication of Legend code and effort.
 
