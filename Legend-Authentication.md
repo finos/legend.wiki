@@ -57,7 +57,96 @@ While the authentication protocol by itself is very data source specific, the cr
 * Authn is relatively heavy in terms of Java library dependencies. How can we prevent these dependencies from leaking all over the place ? For e.g should we shade/relocate all third party dependencies ?
 * Other projects that use Legend need to be able to extend credential acquisition behavior. At the minimum they should be able to define and load their own implementations.
 
-<a name="sketch"/>
+<a name="sketches"/>
 
 # Implementation Sketches
 A few sketches.
+
+Relational.
+```
+# Current 
+RelationalDatabaseConnection my::conn
+{
+   store: my::store,
+   type: Snowflake,
+   specification: Snowflake {
+       name: db1,
+       account1: account1,
+       auth: SnowflakePublic {
+          userName: a
+          privateKeyVaultReference: b 
+          privateKeyPassPhraseVaultReference: c
+       }
+   } 
+}
+
+# Proposed
+
+RelationalDatabaseConnection my::conn
+{
+   store: my::store,
+   type: Snowflake,
+   specification: Snowflake {
+       name: db1,
+       account1: account1,
+       auth: [   <-------------------- auth schemes supported by this connection 
+             SnowflakePublic {   <------ on auth scheme
+                userName: a
+                privateKey: PrivateKeyCredential { <----------- credential
+                   vault: aws/secretsmanager
+                   reference: arn:1234
+                }
+                passPhrase: PlainTextCredential{
+                  vault: aws/secretsmanager
+                  reference: arn:4567
+                }
+            }
+       ]
+   } 
+}
+```
+
+Service store.
+```
+Current 
+
+ServiceStoreConnection my::conn
+{
+   store: my::store,
+   baseUrl: http://data.com
+}
+
+Proposed 
+
+ServiceStoreConnection my::conn
+{
+   store: my::store,
+   baseUrl: http://data.com,
+   auth: [
+      {
+        GSSSO {},
+        mTLS {
+           clientKeyStore : JavaKeyStoreCredential {
+               keyStorePath : /local/certs/api1.jks
+           },
+           caKeyStore: JavaKeyStoreCredential {
+               keyStorePath : /local/certs/ca.jks
+           }
+        },
+        APIKey {
+           key : myKey
+           value : PlainTextCredential {
+              vault: aws/secretsmanager,
+              reference : arn:1234
+           }
+        }             
+      }
+   ]
+}
+
+Persistence 
+
+Mastery 
+
+
+```
