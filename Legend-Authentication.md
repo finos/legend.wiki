@@ -122,10 +122,10 @@ ServiceStoreConnection my::conn
 {
    store: my::store,
    baseUrl: http://data.com,
-   auth: [
-      {
-        GSSSO {},
-        mTLS {
+   auth: [ <-------- service store is a little tricky. Unlike Relational, ServiceStore declares the "schemes" it supports. The auth model needs to carry enough metadata that we can validate if a configured auth is supported by the ServiceStore
+      {    
+        GSSSO {},  
+        mTLS {   
            clientKeyStore : JavaKeyStoreCredential {
                keyStorePath : /local/certs/api1.jks
            },
