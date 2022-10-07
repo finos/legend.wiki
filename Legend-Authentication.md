@@ -5,6 +5,7 @@ This doc is a proposal for refactoring the Legend metamodel (and related impl de
 * [Proposal](#proposal)  
 * [Implementation Considerations](#considerations)  
 * [Implementation Sketches](#sketches)  
+* [Prototype Code](#code)  
 
 <a name="challenges"/>
 
@@ -56,6 +57,7 @@ While the authentication protocol by itself is very data source specific, the cr
 * We might not find the perfect abstraction. Very specific authn impls should be housed where they are used.
 * Authn is relatively heavy in terms of Java library dependencies. How can we prevent these dependencies from leaking all over the place ? For e.g should we shade/relocate all third party dependencies ?
 * Other projects that use Legend need to be able to extend credential acquisition behavior. At the minimum they should be able to define and load their own implementations.
+* How can we make the new metamodel coexist with the old metatmodel, migration path etc.
 
 <a name="sketches"/>
 
@@ -150,3 +152,10 @@ Mastery
 
 
 ```
+
+<a name="code"/>
+
+# Prototype Code
+https://github.com/epsstan/legend-engine/tree/generic-authn/legend-engine-xt-credentials
+
+
