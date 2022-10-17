@@ -1,6 +1,6 @@
 The showcase is a collection of Legend models, example code that showcase various Legend features. 
 
-__Installation__ 
+## Installation
 
 Demonstrates basic installation and usage of Legend Studio and Legend Query.
 
@@ -10,17 +10,42 @@ Demonstrates basic installation and usage of Legend Studio and Legend Query.
    * https://gitlab.com/finosfoundation/legend/showcase/InstallerDemo
    * https://gitlab.com/finosfoundation/legend/showcase/legend-query-demo
 
-__Basic Modeling__
+## Logical Modeling - Basic
 
-Demonstrates basic Legend modeling functionality (classes, attributes, derived properties, constraints, profile, super types)
+Classes, associations, multiplicities, enumerations, diagrams, docs. 
 
-See https://legend.finos.org/studio/-/view/UAT-28982479 
+## Logical Modeling - Advanced
 
-__Relational Showcase__
+Class inheritance, derived properties, stereotypes, profiles, constraints.
 
-__Service Execution Jar__
+## Model To Model Mapping
+
+Tests, user defined functions, union mappings, mapping filters, Pure function support 
+
+## Relational Mapping (Store)
+
+## Query Patterns 
+
+TDS, Graph Fetch, Graph Fetch Checked
+
+## File Generation
+
+## Programmatic Execution 
+
+Service execution jars
 
 See https://github.com/finos/legend/tree/service-exec-jar-example/examples/service-execution-jar 
+
+## Service Store
+
+## Aggregation Aware
+
+## XStore Association Mappings 
+
+## Binding/External Format 
+
+## Services
+
 
 __Artifact Generation__
 
