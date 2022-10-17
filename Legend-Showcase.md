@@ -1,5 +1,15 @@
 The showcase is a collection of Legend models, example code that showcase various Legend features. 
 
+__Installation__ 
+
+Demonstrates basic installation and usage of Legend Studio and Legend Query.
+
+* Docs 
+   * https://github.com/finos/legend/tree/master/installers/docker-compose
+* Showcase Projects 
+   * https://gitlab.com/finosfoundation/legend/showcase/InstallerDemo
+   * https://gitlab.com/finosfoundation/legend/showcase/legend-query-demo
+
 __Basic Modeling__
 
 Demonstrates basic Legend modeling functionality (classes, attributes, derived properties, constraints, profile, super types)
