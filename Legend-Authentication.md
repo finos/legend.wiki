@@ -74,12 +74,12 @@ RelationalDatabaseConnection my::conn
    specification: Snowflake {
        name: db1,
        account1: account1,
-       auth: SnowflakePublic {
+   },
+  auth: SnowflakePublic {
           userName: a
           privateKeyVaultReference: b 
           privateKeyPassPhraseVaultReference: c
-       }
-   } 
+   }
 }
 
 # Proposed
@@ -91,7 +91,8 @@ RelationalDatabaseConnection my::conn
    specification: Snowflake {
        name: db1,
        account1: account1,
-       auth: [   <-------------------- auth schemes supported by this connection 
+   },
+   auth: [   <-------------------- auth schemes supported by this connection 
              SnowflakePublic {   <------ on auth scheme
                 userName: a
                 privateKey: PrivateKeyCredential { <----------- credential
@@ -102,9 +103,8 @@ RelationalDatabaseConnection my::conn
                   vault: aws/secretsmanager
                   reference: arn:4567
                 }
-            }
-       ]
-   } 
+        }
+  ] 
 }
 ```
 
