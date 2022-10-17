@@ -46,18 +46,3 @@ See https://github.com/finos/legend/tree/service-exec-jar-example/examples/servi
 
 ## Services
 
-
-__Artifact Generation__
-
-🚧 : Help needed! 
-
-_Model Change Management__
-
-🚧 : Help needed! 
-
-__Project Dependencies__
-
-Demonstrates how to express dependencies between projects.
-
-🚧 : Help needed! 
-
