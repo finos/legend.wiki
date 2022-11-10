@@ -18,15 +18,15 @@ Classes, associations, multiplicities, enumerations, diagrams, docs.
 
 Class inheritance, derived properties, stereotypes, profiles, constraints.
 
+## Query Patterns 
+
+TDS, Graph Fetch, Graph Fetch Checked
+
 ## Model To Model Mapping
 
 Tests, user defined functions, union mappings, mapping filters, Pure function support 
 
 ## Relational Mapping (Store)
-
-## Query Patterns 
-
-TDS, Graph Fetch, Graph Fetch Checked
 
 ## File Generation
 
