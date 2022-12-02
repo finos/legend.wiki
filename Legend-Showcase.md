@@ -13,6 +13,7 @@ Demonstrates basic installation and usage of Legend Studio and Legend Query.
 ## Logical Modeling - Basic
 
 Classes, associations, multiplicities, enumerations, diagrams, docs. 
+Tests, user defined functions, union mappings, mapping filters, Pure function support 
 
 Legend Studio Project - https://gitlab.com/finosfoundation/legend/showcase/legend-showcase-logical-modeling
 
@@ -23,10 +24,6 @@ Class inheritance, derived properties, stereotypes, profiles, constraints.
 ## Query Patterns 
 
 TDS, Graph Fetch, Graph Fetch Checked
-
-## Model To Model Mapping
-
-Tests, user defined functions, union mappings, mapping filters, Pure function support 
 
 ## Relational Mapping (Store)
 
