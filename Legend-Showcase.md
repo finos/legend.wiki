@@ -14,6 +14,8 @@ Demonstrates basic installation and usage of Legend Studio and Legend Query.
 
 Classes, associations, multiplicities, enumerations, diagrams, docs. 
 
+Legend Studio Project - https://gitlab.com/finosfoundation/legend/showcase/legend-showcase-logical-modeling
+
 ## Logical Modeling - Advanced
 
 Class inheritance, derived properties, stereotypes, profiles, constraints.
