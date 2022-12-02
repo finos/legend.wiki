@@ -12,8 +12,18 @@ Demonstrates basic installation and usage of Legend Studio and Legend Query.
 
 ## Logical Modeling - Basic
 
-Classes, associations, multiplicities, enumerations, diagrams, docs. 
-Tests, user defined functions, union mappings, mapping filters, Pure function support 
+This showcase demonstrates the following features :
+* Classes
+* Associations
+* Multiplicities
+* Enumerations
+* Diagrams
+* Docs
+* Tests
+* User defined functions
+* Union mappings
+* Mapping filters
+* Pure function support 
 
 Legend Studio Project - https://gitlab.com/finosfoundation/legend/showcase/legend-showcase-logical-modeling
 
