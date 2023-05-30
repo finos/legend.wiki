@@ -6,7 +6,7 @@ This is the release guide for Legend, including `Legend Omnibus` and various Leg
 
 Legend Omnibus is an `all-in-one`, zero-configuration, zero-setup distribution of Legend; and we use it to record the combinations of Legend components that work together. Its releases are tracked at https://legend.finos.org/releases
 
-> Note that the main point of this release is to keep a record of the combination of various Legend components (as well as their configs) that work with one another. To ensure the configs stay up-to-date, we have an integration test for the omnibus running on the `snapshots` of all the components so that breaking changes are made in the components (their startup mechanism, config, etc.), we would be alerted of this.
+> Note that the main point of this release is to keep a record of the combination of various Legend components (as well as their configs) that work with one another. To ensure the configs stay up-to-date, we have scheduled a [workflow](https://github.com/finos/legend/actions/workflows/publish-docker-snapshot.yml) to test and publish the omnibus running on the `snapshots` of all the components so that breaking changes are made in the components (their startup mechanism, config, etc.), we would be alerted of this
 
 To create a new release of Legend Omnibus, manually trigger the [(Manual) Create New Docker Release](https://github.com/finos/legend/actions/workflows/manual__create-new-docker-release.yml) pipeline. This pipeline will ask for various Legend components' versions, please provide the ones that need a bump, the tag for the Legend Omnibus could be left blank and that would default to the current date in YYYY-MM-DD format (e.g., 2019-10-01). See the screenshot below for an example:
 
