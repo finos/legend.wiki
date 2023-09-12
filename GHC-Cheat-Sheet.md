@@ -1,6 +1,6 @@
 # Legend Set Up
 
-# Mini User Guide for Data Modelling Exercise
+# Data Modelling Guide
 ## Relational Database
 ## Create Class
 ## Create Association
