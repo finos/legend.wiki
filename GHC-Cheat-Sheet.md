@@ -35,6 +35,7 @@ To sort query results, navigate to the "result set modifier" and add filter cond
 
 ## Remove duplicates
 To remove duplicate values to create a unique set of values, click on "result set modifier" and check the "Eliminate duplicate rows" box.
+
 <img width="566" alt="image" src="https://github.com/finos/legend/assets/59034910/3f998419-e430-43e8-937a-7db9aaf68da7">
 
 ## Restrict number of rows
