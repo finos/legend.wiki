@@ -23,6 +23,7 @@
 4. Add a filter to your query by dragging & dropping an attribute to the "filter" panel. Click on the drop down to see available filter options. Alternatively, you can add a filter by right-clicking on the table values. Note: the filter specs will not be persisted in the query.
 <img width="1431" alt="image" src="https://github.com/finos/legend/assets/59034910/e54ad316-a1b4-4223-892f-d9c083953b88">
 <img width="933" alt="image" src="https://github.com/finos/legend/assets/59034910/1ed347d5-8388-462c-bb8b-2eded54985de">
+
 ## Sort query results
 5. To sort query results, navigate to the "result set modifier" and add filter conditions. Alternatively, you can sort the results directly in the table by clicking on the column headers. Note: the filter specs will not be persisted in the query.
 <img width="509" alt="image" src="https://github.com/finos/legend/assets/59034910/93d5a44e-7027-40f1-8432-2ce74b1c43ff">
