@@ -1,5 +1,49 @@
 # Legend Set Up
 
+## Step 1: Gain access to your Workshop Studio AWS account
+
+1. Open AWS Workshop Studio at [https://catalog.us-east-1.prod.workshops.aws/join/](https://catalog.us-east-1.prod.workshops.aws/join/)
+2. Choose your preferred sign-in method. For AWS guided events, choose Email OTP.
+
+<img width="420" alt="image" src="https://github.com/finos/legend/assets/59034910/8333c509-ac23-4b0f-949e-8335aaaa74c6">
+
+3. Enter the code provided by the event organizer into the text box. You will usually find this code on a slide that is being shown, or a paper printout at your table.
+
+<img width="417" alt="image" src="https://github.com/finos/legend/assets/59034910/a6ceada3-8789-497a-9244-a930306d073e">
+
+4. Read and agree to the Terms and Conditions by selecting I agree with the terms and conditions and choose Join Event.
+
+<img width="640" alt="image" src="https://github.com/finos/legend/assets/59034910/3d349382-71e6-4687-8276-4954549c14a6">
+
+## Step 2: Access the console of your AWS account
+
+1. Access the console of your AWS account for the event by clicking the link in the sidebar.
+
+<img width="211" alt="image" src="https://github.com/finos/legend/assets/59034910/7308a4a5-80e3-4385-8d7e-04a521f5815a">
+
+2. Click on the Legend GitHub [Link](https://github.com/finos/legend/tree/master/installers/ghc)and Launch CloudFormation stack
+
+<img width="1568" alt="image" src="https://github.com/finos/legend/assets/59034910/b2166f9e-df27-4891-bd42-c2ef39cf2703">
+
+You will be taken to the Quick create stack 
+
+## Step 3: Setup Legend Workbench
+1. Acknowledge and click Create stack. 
+
+<img width="1260" alt="image" src="https://github.com/finos/legend/assets/59034910/daa17dda-ec7a-4bf3-8d81-006e08d30eef">
+
+This takes a few minutes to complete.
+
+## Step 4: Launch Legend Workbench and begin exploration
+
+After the CloudFormation stack completes, you are now ready to launch the Legend Workbench URL. 
+
+1. Select outputs tab and click on Studio Url
+
+<img width="1268" alt="image" src="https://github.com/finos/legend/assets/59034910/3de61582-3292-481d-8ede-718e339aceb9">
+
+You are all set! 
+
 # Data Modelling Guide
 ## Edit the Relational Schema
 ## Build Joins
