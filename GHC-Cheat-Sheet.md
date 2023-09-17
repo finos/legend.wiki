@@ -21,7 +21,7 @@
 
 <img width="211" alt="image" src="https://github.com/finos/legend/assets/59034910/7308a4a5-80e3-4385-8d7e-04a521f5815a">
 
-2. Click on the Legend GitHub [Link](https://github.com/finos/legend/tree/master/installers/ghc)and Launch CloudFormation stack
+2. Click on the Legend GitHub [Link](https://github.com/finos/legend/tree/master/installers/ghc) and Launch CloudFormation stack
 
 <img width="1568" alt="image" src="https://github.com/finos/legend/assets/59034910/b2166f9e-df27-4891-bd42-c2ef39cf2703">
 
