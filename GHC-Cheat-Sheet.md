@@ -11,7 +11,7 @@
 
 <img width="417" alt="image" src="https://github.com/finos/legend/assets/59034910/a6ceada3-8789-497a-9244-a930306d073e">
 
-4. Read and agree to the Terms and Conditions by selecting I agree with the terms and conditions and choose Join Event.
+4. Read and agree to the Terms and Conditions by selecting _I agree with the terms and conditions_ and choose Join Event.
 
 <img width="640" alt="image" src="https://github.com/finos/legend/assets/59034910/3d349382-71e6-4687-8276-4954549c14a6">
 
