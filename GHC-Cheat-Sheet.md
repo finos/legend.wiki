@@ -42,15 +42,35 @@ After the CloudFormation stack completes, you are now ready to launch the Legend
 
 <img width="1268" alt="image" src="https://github.com/finos/legend/assets/59034910/3de61582-3292-481d-8ede-718e339aceb9">
 
+## Step 5: Choose Legend project and create workspace
+
+1. Choose the <<TBD>> Legend project by clicking on the drop down.
+
+<<Add screenshot>>
+
+2. Hit the "+" symbol to create a workspace to start working in Legend.
+
+<<Add screenshot>>
+
 You are all set! 
 
-# Data Modelling Guide
-## Edit the Relational Schema
-## Build Joins
-## Create a New Class
-## Formalize Associations
-## Map the New Class
-## Visualize in a Diagram
+# Data Modeling Guide
+
+## Edit the Relational Schema (Follow along)
+
+The first step to bring in the additional surface temperature dataset is to define the schema.  We will add to the relational model already defined.
+
+## Build Joins (Follow along)
+ow that the table schema for surface temperature is defined, we need to join it with the country dataset.  We will add a join for the two tables into the relationship schema.
+
+## Create a New Class (Your turn)
+The relational schema is now complete. We start building the logical model to define the entity.  You will add a class for Surface Temperature. <<Add instructions>>
+
+## Map the New Class (Your turn)
+The last step in modeling is mapping the physical schema definition to the logical model. <<Add instructions>>
+
+## Visualize in a Diagram (Your turn)
+Navigate to the "EmissionsModelDiagram" under the model package.  You can now drag and drop the SurfaceTemperature class onto the diagram.  You can see that the relationship to the Country class was added for you based on the association that we modeled earlier.
 
 # Mini User Guide for Data Queries
 
