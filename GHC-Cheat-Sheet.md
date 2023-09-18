@@ -62,18 +62,37 @@ You are all set!
 
 ## Edit the Relational Schema (Follow along)
 
-The first step to bring in the additional surface temperature dataset is to define the schema.  We will add to the relational model already defined.
+First, let's create a new table in our relational schema so that we can bring in the new surface temperature dataset.
 
 ## Build Joins (Follow along)
-ow that the table schema for surface temperature is defined, we need to join it with the country dataset.  We will add a join for the two tables into the relationship schema.
+Now that the table schema for surface temperature is defined, we need to join it with the country dataset. We will add a join for the two tables into the relationship schema.
 
-## Create a New Class (Your turn)
-The relational schema is now complete. We start building the logical model to define the entity.  You will add a class for Surface Temperature. <<Add instructions>>
+## Create a New Class (Let's do this together)
+Let's create a new _SurfaceTemperature_ class. 
 
-## Map the New Class (Your turn)
+1. Make sure that the model package is highlighted/selected.
+<img width="443" alt="image" src="https://github.com/finos/legend/assets/59034910/583beef9-710f-4469-a640-3f6674cbecfa">
+
+2. Click on the "+" icon and select _Class_.
+<img width="577" alt="image" src="https://github.com/finos/legend/assets/59034910/8d476694-175c-43c5-929c-cf8ae58cf3a8">
+
+3. Name the new Class SurfaceTemperature. All in one word, camelcase. Click "create" when done.
+<img width="636" alt="image" src="https://github.com/finos/legend/assets/59034910/65864a4a-2056-490f-953c-13f5bedb3202">
+
+4. Add 3 attributes to your class by hitting the "+" sign: _country, year, temperatureChange_. Please see screenshot for datatype and cardinality.
+<img width="1253" alt="image" src="https://github.com/finos/legend/assets/59034910/bb5b34ae-5423-47a0-b1a3-138d664a994c">
+
+5. Hit F9 or click on the Hammer icon at the bottom right to compile your new code.
+
+<img width="146" alt="image" src="https://github.com/finos/legend/assets/59034910/8638715c-1703-46ff-98dd-8a7969985740">
+
+
+ We start building the logical model to define the entity.  You will add a class for Surface Temperature. <<Add instructions>>
+
+## Map the New Class (Let's do this together)
 The last step in modeling is mapping the physical schema definition to the logical model. <<Add instructions>>
 
-## Visualize in a Diagram (Your turn)
+## Visualize in a Diagram (Let's do this together)
 Navigate to the "EmissionsModelDiagram" under the model package.  You can now drag and drop the SurfaceTemperature class onto the diagram.  You can see that the relationship to the Country class was added for you based on the association that we modeled earlier.
 
 # Mini User Guide for Data Queries
