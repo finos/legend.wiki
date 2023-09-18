@@ -38,23 +38,23 @@ You will be taken to the Quick create stack
 This takes a few minutes to complete.
 
 ## Step 4: Launch Legend Workbench and begin exploration
-<img width="835" alt="image" src="https://github.com/finos/legend/assets/59034910/6f2c5d4f-77ed-4cd6-8f1a-81ac83fba071">
 
 After the CloudFormation stack completes, you are now ready to launch the Legend Workbench URL. 
 
 1. Select outputs tab and click on Studio Url
 
-<img width="1268" alt="image" src="https://github.com/finos/legend/assets/59034910/3de61582-3292-481d-8ede-718e339aceb9">
+<img width="835" alt="image" src="https://github.com/finos/legend/assets/59034910/6f2c5d4f-77ed-4cd6-8f1a-81ac83fba071">
 
 ## Step 5: Choose Legend project and create workspace
 
-1. Choose the <<TBD>> Legend project by clicking on the drop down.
+1. Choose the _LegendStarterModel_ Legend project by clicking on the drop down.
 
-<<Add screenshot>>
+<img width="1459" alt="image" src="https://github.com/finos/legend/assets/59034910/60517280-e15d-44af-9f85-4b2f7a49d21b">
 
-2. Hit the "+" symbol to create a workspace to start working in Legend.
+2. Hit the "+" symbol to create a workspace to start working in Legend. You can give the workspace any name you want.
 
-<<Add screenshot>>
+<img width="908" alt="image" src="https://github.com/finos/legend/assets/59034910/21c6704b-4bcb-492c-9cae-9505093a433a">
+<img width="767" alt="image" src="https://github.com/finos/legend/assets/59034910/8fc5be86-dd7a-4e72-95c5-764d931cfeed">
 
 You are all set! 
 
