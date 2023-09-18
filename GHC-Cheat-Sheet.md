@@ -83,14 +83,25 @@ Let's create a new _SurfaceTemperature_ class.
 <img width="1253" alt="image" src="https://github.com/finos/legend/assets/59034910/bb5b34ae-5423-47a0-b1a3-138d664a994c">
 
 5. Hit F9 or click on the Hammer icon at the bottom right to compile your new code.
-
 <img width="146" alt="image" src="https://github.com/finos/legend/assets/59034910/8638715c-1703-46ff-98dd-8a7969985740">
 
-
- We start building the logical model to define the entity.  You will add a class for Surface Temperature. <<Add instructions>>
-
 ## Map the New Class (Let's do this together)
-The last step in modeling is mapping the physical schema definition to the logical model. <<Add instructions>>
+Now, we will map our new _SurfaceTemperature _Class to our data. 
+
+1. Navigate to the _SustainabilityStatisticsMapping_ in the mapping package.
+<img width="776" alt="image" src="https://github.com/finos/legend/assets/59034910/e6fd5553-b9de-4761-9ead-6eba1aa11fa4">
+
+2. Drag and drop the _SurfaceTemperature_ Class in the Mapping Editor (where also the other Classes are listed). Hit "Create" in the dialog that pops up.
+<img width="1076" alt="image" src="https://github.com/finos/legend/assets/59034910/affca50b-333f-49fb-b47e-f4f28a95c3ee">
+
+3. Navigate to the store package, and select the _SustainabilityStatisticsDatabase_. Drag the store into the source Editor on the right-hand side. Select the surface_temperature_change table from the drop down that appears.
+<img width="1408" alt="image" src="https://github.com/finos/legend/assets/59034910/59736411-774e-4e9e-8c82-276f5b5746cb">
+
+4. Drag and drop the columns of the surface temperature datasets (on the right) to the respective attributes (on the left). See screenshot for details.
+<img width="1105" alt="image" src="https://github.com/finos/legend/assets/59034910/36bd5b9b-c05a-4cf7-a087-1a731bcd8638">
+
+5. Hit F9 or click on the Hammer icon at the bottom right to compile your new code.
+<img width="146" alt="image" src="https://github.com/finos/legend/assets/59034910/8638715c-1703-46ff-98dd-8a7969985740">
 
 ## Visualize in a Diagram (Let's do this together)
 Navigate to the "EmissionsModelDiagram" under the model package.  You can now drag and drop the SurfaceTemperature class onto the diagram.  You can see that the relationship to the Country class was added for you based on the association that we modeled earlier.
