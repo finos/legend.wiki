@@ -86,7 +86,7 @@ Let's create a new _SurfaceTemperature_ class.
 <img width="146" alt="image" src="https://github.com/finos/legend/assets/59034910/8638715c-1703-46ff-98dd-8a7969985740">
 
 ## Map the New Class (Let's do this together)
-Now, we will map our new _SurfaceTemperature _Class to our data. 
+Now, we will map our new _SurfaceTemperature _ Class to our data. 
 
 1. Navigate to the _SustainabilityStatisticsMapping_ in the mapping package.
 <img width="776" alt="image" src="https://github.com/finos/legend/assets/59034910/e6fd5553-b9de-4761-9ead-6eba1aa11fa4">
@@ -102,6 +102,12 @@ Now, we will map our new _SurfaceTemperature _Class to our data.
 
 5. Hit F9 or click on the Hammer icon at the bottom right to compile your new code.
 <img width="146" alt="image" src="https://github.com/finos/legend/assets/59034910/8638715c-1703-46ff-98dd-8a7969985740">
+
+## Build the relationship between our 2 datasets 
+
+1. Use the Country Class to build the relationship between _ProductionBasedCarbonDioxideEmissions_ Class and the _SurfaceTemperature_ Class. Navigate to the Country Class and add the surfaceTemperature attribute. See screenshot for details.
+
+<img width="1413" alt="image" src="https://github.com/finos/legend/assets/59034910/c0d60e53-325c-4eda-811e-1ec73cc1d7a4">
 
 ## Visualize in a Diagram (Let's do this together)
 Navigate to the "EmissionsModelDiagram" under the model package.  You can now drag and drop the SurfaceTemperature class onto the diagram.  You can see that the relationship to the Country class was added for you based on the association that we modeled earlier.
