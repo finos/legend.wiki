@@ -114,7 +114,8 @@ Now, we will map our new _SurfaceTemperature _ Class to our data.
 
 
 ## Visualize in a Diagram (Let's do this together)
-Navigate to the "EmissionsModelDiagram" under the model package.  You can now drag and drop the SurfaceTemperature class onto the diagram.  You can see that the relationship to the Country class was added for you based on the association that we modeled earlier.
+1. Navigate to the "EmissionsModelDiagram" under the model package.  
+2. You can now drag and drop the _SurfaceTemperature_ class onto the diagram.  You can see that the relationship to the Country class was added for you based on the association that we modeled earlier. Tip: You can move the class box and the relationship lines around to make the diagram pretty.
 
 <img width="1448" alt="image" src="https://github.com/finos/legend/assets/59034910/d0540289-d7d0-4795-9ded-b7b6d1b6d5ef">
 
@@ -163,7 +164,3 @@ To remove duplicate values to create a unique set of values, click on "result se
 To specify in your query how many rows you'd like to have returned go to the "result set modifier" and enter the desired value under "Limit results".
 
 <img width="584" alt="image" src="https://github.com/finos/legend/assets/59034910/a2c11402-35ba-4101-949e-8d71f2474123">
-
-
-
-# References
