@@ -109,8 +109,15 @@ Now, we will map our new _SurfaceTemperature _ Class to our data.
 
 <img width="1413" alt="image" src="https://github.com/finos/legend/assets/59034910/c0d60e53-325c-4eda-811e-1ec73cc1d7a4">
 
+2. Now update your Country Class Mapping. Navigate to the _SustainabilityStatisticsMapping_, select the _Country_ Class and map the _country_surface_temperature_join_ to the _surfaceTemperature_ attribute.
+<img width="1452" alt="image" src="https://github.com/finos/legend/assets/59034910/2420c1c3-43d6-48b8-8e69-e3fd38e16c69">
+
+
 ## Visualize in a Diagram (Let's do this together)
 Navigate to the "EmissionsModelDiagram" under the model package.  You can now drag and drop the SurfaceTemperature class onto the diagram.  You can see that the relationship to the Country class was added for you based on the association that we modeled earlier.
+
+<img width="1448" alt="image" src="https://github.com/finos/legend/assets/59034910/410cf1f2-c26d-44ab-97c7-b0d12c5e5d8e">
+
 
 # Mini User Guide for Data Queries
 
