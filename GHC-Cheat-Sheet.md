@@ -116,8 +116,7 @@ Now, we will map our new _SurfaceTemperature _ Class to our data.
 ## Visualize in a Diagram (Let's do this together)
 Navigate to the "EmissionsModelDiagram" under the model package.  You can now drag and drop the SurfaceTemperature class onto the diagram.  You can see that the relationship to the Country class was added for you based on the association that we modeled earlier.
 
-<img width="1448" alt="image" src="https://github.com/finos/legend/assets/59034910/410cf1f2-c26d-44ab-97c7-b0d12c5e5d8e">
-
+<img width="1448" alt="image" src="https://github.com/finos/legend/assets/59034910/d0540289-d7d0-4795-9ded-b7b6d1b6d5ef">
 
 # Mini User Guide for Data Queries
 
