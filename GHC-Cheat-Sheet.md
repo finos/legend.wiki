@@ -35,10 +35,12 @@ You will be taken to the Quick create stack
 1. Acknowledge and click Create stack. 
 
 <img width="1260" alt="image" src="https://github.com/finos/legend/assets/59034910/daa17dda-ec7a-4bf3-8d81-006e08d30eef">
+<img width="619" alt="image" src="https://github.com/finos/legend/assets/59034910/d923a9c6-dc24-492c-b254-17db392dc253">
 
 This takes a few minutes to complete.
 
 ## Step 4: Launch Legend Workbench and begin exploration
+<img width="835" alt="image" src="https://github.com/finos/legend/assets/59034910/6f2c5d4f-77ed-4cd6-8f1a-81ac83fba071">
 
 After the CloudFormation stack completes, you are now ready to launch the Legend Workbench URL. 
 
