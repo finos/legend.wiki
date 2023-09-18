@@ -14,13 +14,15 @@
 4. Read and agree to the Terms and Conditions by selecting _I agree with the terms and conditions_ and choose Join Event.
 
 <img width="640" alt="image" src="https://github.com/finos/legend/assets/59034910/3d349382-71e6-4687-8276-4954549c14a6">
+<img width="920" alt="image" src="https://github.com/finos/legend/assets/59034910/1bd7e7a8-211c-49f7-a841-2107a08bfd0f">
+
 
 ## Step 2: Access the console of your AWS account
 
 1. Access the console of your AWS account for the event by clicking the link in the sidebar.
 
 <img width="211" alt="image" src="https://github.com/finos/legend/assets/59034910/7308a4a5-80e3-4385-8d7e-04a521f5815a">
-<img width="920" alt="image" src="https://github.com/finos/legend/assets/59034910/1bd7e7a8-211c-49f7-a841-2107a08bfd0f">
+<img width="1145" alt="image" src="https://github.com/finos/legend/assets/59034910/0f04f304-2222-430d-8ea9-024119d28c10">
 
 
 2. Click on the Legend GitHub [Link](https://github.com/finos/legend/tree/master/installers/ghc) and Launch CloudFormation stack
