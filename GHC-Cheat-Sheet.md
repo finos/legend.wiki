@@ -166,5 +166,7 @@ To specify in your query how many rows you'd like to have returned go to the "re
 <img width="584" alt="image" src="https://github.com/finos/legend/assets/59034910/a2c11402-35ba-4101-949e-8d71f2474123">
 
 # Resources
+## Data Model 
+Please refer to this document to see the entire data model code. You can copy/paste this in your Studio project when hitting F8 to enter text mode and then F9 to compile. Make sure that the any other code is deleted before doing this.
 [GHCModelCode.docx](https://github.com/finos/legend/files/12665271/GHCModelCode.docx)
 
