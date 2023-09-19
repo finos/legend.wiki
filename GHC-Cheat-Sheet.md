@@ -167,6 +167,6 @@ To specify in your query how many rows you'd like to have returned go to the "re
 
 # Resources
 ## Data Model 
-Please refer to this document to see the entire data model code. You can copy/paste this in your Studio project when hitting F8 to enter text mode and then F9 to compile. Make sure that the any other code is deleted before doing this.
+**Last Resort** in case you get stuck during the exercises or your Legend instances crashes. Please refer to this document to see the entire data model code (including data queries). You can copy/paste this in your Studio project when hitting F8 to enter text mode and then F9 to compile. Make sure that the any other code is deleted before doing this.
 [GHCModelCode.docx](https://github.com/finos/legend/files/12665271/GHCModelCode.docx)
 
