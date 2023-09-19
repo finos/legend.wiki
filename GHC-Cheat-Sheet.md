@@ -164,3 +164,7 @@ To remove duplicate values to create a unique set of values, click on "result se
 To specify in your query how many rows you'd like to have returned go to the "result set modifier" and enter the desired value under "Limit results".
 
 <img width="584" alt="image" src="https://github.com/finos/legend/assets/59034910/a2c11402-35ba-4101-949e-8d71f2474123">
+
+# Resources
+[GHCModelCode.docx](https://github.com/finos/legend/files/12665271/GHCModelCode.docx)
+
