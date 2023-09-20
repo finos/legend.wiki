@@ -7,7 +7,7 @@
 
 <img width="420" alt="image" src="https://github.com/finos/legend/assets/59034910/8333c509-ac23-4b0f-949e-8335aaaa74c6">
 
-3. Enter the code provided by the event organizer into the text box. You will usually find this code on a slide that is being shown, or a paper printout at your table.
+3. Enter the code provided by the event organizer into the text box. You will usually find this code on a slide that is being shown, or a paper printout at your table. **You can skip this step if the link under #1 already contains the access code.**
 
 <img width="417" alt="image" src="https://github.com/finos/legend/assets/59034910/a6ceada3-8789-497a-9244-a930306d073e">
 
