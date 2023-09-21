@@ -23,11 +23,11 @@
 <img width="1145" alt="image" src="https://github.com/finos/legend/assets/59034910/0f04f304-2222-430d-8ea9-024119d28c10">
 
 
-2. Click on the Legend GitHub [Link](https://github.com/finos/legend/tree/master/installers/ghc) and Launch CloudFormation stack
+2. Go to the [Legend GitHub Website](https://github.com/finos/legend/tree/master/installers/ghc) in a new browser tab and click on the "Launch Stack" at the bottom of the page.
 
 <img width="1568" alt="image" src="https://github.com/finos/legend/assets/59034910/b2166f9e-df27-4891-bd42-c2ef39cf2703">
 
-You will be taken to the Quick create stack 
+You will be taken to the Quick create stack page.
 
 ## Step 3: Setup Legend Workbench
 1. Acknowledge and click Create stack. 
