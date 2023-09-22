@@ -171,6 +171,7 @@ Query 1: Get the number of distinct countries that have production based carbon 
 
 Query 2: Get the list of distinct countries that have production-based carbon dioxide emission statistics.
 <img width="1425" alt="image" src="https://github.com/finos/legend/assets/59034910/911bee80-8728-4724-86cb-7cd6625a6309">
+<img width="1163" alt="image" src="https://github.com/finos/legend/assets/59034910/d86253d7-3748-421f-907d-2c085ae592cf">
 
 Get the top 10 countries with highest carbon dioxide emissions in 2021.
 <img width="1418" alt="image" src="https://github.com/finos/legend/assets/59034910/d5eb9bf4-48bc-40f8-9f3f-7d39d40d0df9">
