@@ -165,6 +165,22 @@ To specify in your query how many rows you'd like to have returned go to the "re
 
 <img width="584" alt="image" src="https://github.com/finos/legend/assets/59034910/a2c11402-35ba-4101-949e-8d71f2474123">
 
+## Query Results
+Query 1: Get the number of distinct countries that have production based carbon dioxide emission statistics.
+<img width="1420" alt="image" src="https://github.com/finos/legend/assets/59034910/dfffa8c6-b19a-43cd-9d93-3cb30ad49cb2">
+
+Query 2: Get the list of distinct countries that have production-based carbon dioxide emission statistics.
+<img width="1425" alt="image" src="https://github.com/finos/legend/assets/59034910/911bee80-8728-4724-86cb-7cd6625a6309">
+
+Get the top 10 countries with highest carbon dioxide emissions in 2021.
+<img width="1418" alt="image" src="https://github.com/finos/legend/assets/59034910/d5eb9bf4-48bc-40f8-9f3f-7d39d40d0df9">
+<img width="1168" alt="image" src="https://github.com/finos/legend/assets/59034910/71f00629-53bd-404d-ba1e-823d47f9f4fb">
+
+Query 3: Get top 10 countries by average emissions across all years available in the data set.
+<img width="1429" alt="image" src="https://github.com/finos/legend/assets/59034910/487654f2-1b92-48e9-a034-e8a1b0f00d0c">
+<img width="1160" alt="image" src="https://github.com/finos/legend/assets/59034910/f738ff45-0304-4235-a31d-028dfebd800e">
+
+
 # Resources
 ## Data Model 
 **Last Resort** in case you get stuck during the exercises or your Legend instances crashes. Please refer to this document to see the entire data model code (including data queries). You can copy/paste this in your Studio project when hitting F8 to enter text mode and then F9 to compile. Make sure that the any other code is deleted before doing this.
@@ -175,3 +191,6 @@ To specify in your query how many rows you'd like to have returned go to the "re
 ## Legend Website
 
 [https://legend.finos.org/](https://legend.finos.org/)
+
+## Deck
+
