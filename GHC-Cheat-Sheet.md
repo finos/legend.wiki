@@ -194,4 +194,4 @@ Query 3: Get top 10 countries by average emissions across all years available in
 [https://legend.finos.org/](https://legend.finos.org/)
 
 ## Deck
-
+[GraceHopper_Final.pdf](https://github.com/finos/legend/files/12709443/GraceHopper_Final.pdf)
