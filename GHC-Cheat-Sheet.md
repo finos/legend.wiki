@@ -165,15 +165,25 @@ To specify in your query how many rows you'd like to have returned go to the "re
 
 <img width="584" alt="image" src="https://github.com/finos/legend/assets/59034910/a2c11402-35ba-4101-949e-8d71f2474123">
 
+# Resources
+## Deck
+[GraceHopper_Final.pdf](https://github.com/finos/legend/files/12709443/GraceHopper_Final.pdf)
+
+## Data Model 
+**Last Resort** in case you get stuck during the exercises or your Legend instances crashes. Please refer to this document to see the entire data model code (including data queries). You can copy/paste this in your Studio project when hitting F8 to enter text mode and then F9 to compile. Make sure that the any other code is deleted before doing this.
+
+* Word file [GHCModelCode.docx](https://github.com/finos/legend/files/12665271/GHCModelCode.docx)
+* Text file [grace_hopper_code.txt](https://github.com/finos/legend/files/12686670/grace_hopper_code.txt)
+
 ## Query Results
-Query 1: Get the number of distinct countries that have production based carbon dioxide emission statistics.
+Query 1 - Part 1: Get the number of distinct countries that have production based carbon dioxide emission statistics.
 <img width="1420" alt="image" src="https://github.com/finos/legend/assets/59034910/dfffa8c6-b19a-43cd-9d93-3cb30ad49cb2">
 
-Query 2: Get the list of distinct countries that have production-based carbon dioxide emission statistics.
+Query 1 - Part 2: Get the list of distinct countries that have production-based carbon dioxide emission statistics.
 <img width="1425" alt="image" src="https://github.com/finos/legend/assets/59034910/911bee80-8728-4724-86cb-7cd6625a6309">
 <img width="1163" alt="image" src="https://github.com/finos/legend/assets/59034910/d86253d7-3748-421f-907d-2c085ae592cf">
 
-Get the top 10 countries with highest carbon dioxide emissions in 2021.
+Query 2: Get the top 10 countries with highest carbon dioxide emissions in 2021.
 <img width="1418" alt="image" src="https://github.com/finos/legend/assets/59034910/d5eb9bf4-48bc-40f8-9f3f-7d39d40d0df9">
 <img width="1168" alt="image" src="https://github.com/finos/legend/assets/59034910/71f00629-53bd-404d-ba1e-823d47f9f4fb">
 
@@ -181,17 +191,16 @@ Query 3: Get top 10 countries by average emissions across all years available in
 <img width="1429" alt="image" src="https://github.com/finos/legend/assets/59034910/487654f2-1b92-48e9-a034-e8a1b0f00d0c">
 <img width="1160" alt="image" src="https://github.com/finos/legend/assets/59034910/f738ff45-0304-4235-a31d-028dfebd800e">
 
+Query 4: List all countries and their surface temperature change in 2020.
+<img width="1428" alt="image" src="https://github.com/finos/legend/assets/59034910/51809dba-a580-4442-a5df-dfa0c91f8024">
 
-# Resources
-## Data Model 
-**Last Resort** in case you get stuck during the exercises or your Legend instances crashes. Please refer to this document to see the entire data model code (including data queries). You can copy/paste this in your Studio project when hitting F8 to enter text mode and then F9 to compile. Make sure that the any other code is deleted before doing this.
+Query 5: Get top 10 countries with largest surface temperature change between 2016 and 2021.
+<img width="1432" alt="image" src="https://github.com/finos/legend/assets/59034910/952e696d-e7ba-4c14-a1f9-0e86d94dab5d">
+<img width="1168" alt="image" src="https://github.com/finos/legend/assets/59034910/365ce7f3-7183-4438-b7a8-4f7d802d6e9e">
 
-* Word file [GHCModelCode.docx](https://github.com/finos/legend/files/12665271/GHCModelCode.docx)
-* Text file [grace_hopper_code.txt](https://github.com/finos/legend/files/12686670/grace_hopper_code.txt)
+Query 6: Query and sort countries by average (1)surface temperature & then by average (2)carbon dioxide across all years since 2001
+<img width="1438" alt="image" src="https://github.com/finos/legend/assets/59034910/314c2434-6c8e-4947-8f61-3a85bb5af633">
 
 ## Legend Website
 
 [https://legend.finos.org/](https://legend.finos.org/)
-
-## Deck
-[GraceHopper_Final.pdf](https://github.com/finos/legend/files/12709443/GraceHopper_Final.pdf)
