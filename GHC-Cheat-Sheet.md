@@ -119,6 +119,15 @@ Now, we will map our new _SurfaceTemperature _ Class to our data.
 
 <img width="1448" alt="image" src="https://github.com/finos/legend/assets/59034910/d0540289-d7d0-4795-9ded-b7b6d1b6d5ef">
 
+# Data Queries
+* Query 1 - Part 1: Get the number of distinct countries that have production based carbon dioxide emission statistics.
+* Query 1 - Part 2: Get the list of distinct countries that have production-based carbon dioxide emission statistics.
+* Query 2: Get the top 10 countries with highest carbon dioxide emissions in 2021.
+* Query 3: Get top 10 countries by average emissions across all years available in the data set.
+* Query 4: List all countries and their surface temperature change in 2020.
+* Query 5: Get top 10 countries with largest surface temperature change between 2016 and 2021.
+* Query 6: Query and sort countries by average (1)surface temperature & then by average (2)carbon dioxide across all years since 2001
+
 # Mini User Guide for Data Queries
 
 ## Launch queries
