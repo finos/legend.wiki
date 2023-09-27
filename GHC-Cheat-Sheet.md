@@ -4,7 +4,7 @@
 
 1. Open AWS Workshop Studio at [https://catalog.us-east-1.prod.workshops.aws/join](https://catalog.us-east-1.prod.workshops.aws/join)
 
-2. Choose your preferred sign-in method. For AWS guided events, choose Email OTP.
+2. Choose your preferred sign-in method (SSO or using your Amazon retail account)
 
 <img width="420" alt="image" src="https://github.com/finos/legend/assets/59034910/8333c509-ac23-4b0f-949e-8335aaaa74c6">
 
