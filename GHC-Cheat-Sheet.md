@@ -2,7 +2,7 @@
 
 ## Step 1: Gain access to your Workshop Studio AWS account
 
-1. Open AWS Workshop Studio at [[https://catalog.us-east-1.prod.workshops.aws/join?access-code=7a77-0eb03a-4e](https://urldefense.com/v3/__https:/catalog.us-east-1.prod.workshops.aws/join?access-code=7a77-0eb03a-4e__;!!O2kDR7mm-zSJ!q9wvl0V7zZWJVqDdHd1FKrzNhwPoyP2OWeZvPxWhGN-utbIxG1u4sXSCwcjbeU5SW24mqxYOZpi_BCkPqgnG$)](https://catalog.us-east-1.prod.workshops.aws/join)
+1. Open AWS Workshop Studio at [https://catalog.us-east-1.prod.workshops.aws/join](https://catalog.us-east-1.prod.workshops.aws/join)
 
 2. Choose your preferred sign-in method. For AWS guided events, choose Email OTP.
 
