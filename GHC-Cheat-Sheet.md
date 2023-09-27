@@ -30,7 +30,7 @@
 
 <img width="1163" alt="image" src="https://github.com/finos/legend/assets/59034910/c87e9a37-c351-4399-ad8c-2a93c5362109">
 
-## Step 5: Navigate to the output tab and click on the Studio URL to launch the Legend Studio Workbench.
+## Step 5: Navigate to the Output tab and click on the Studio URL to launch the Legend Studio Workbench.
 
 <img width="1169" alt="image" src="https://github.com/finos/legend/assets/59034910/d65ae54f-07f2-4f86-9ee2-98c6743e05e8">
 
@@ -40,10 +40,14 @@
 
 <img width="1459" alt="image" src="https://github.com/finos/legend/assets/59034910/60517280-e15d-44af-9f85-4b2f7a49d21b">
 
-2. Hit the "+" symbol to create a workspace to start working in Legend. You can give the workspace any name you want. Click on "Edit Workspace" to get started with Legend Studio.
+2. Hit the "+" symbol to create a workspace to start working in Legend. You can give the workspace any name you want.
 
 <img width="908" alt="image" src="https://github.com/finos/legend/assets/59034910/21c6704b-4bcb-492c-9cae-9505093a433a">
 <img width="767" alt="image" src="https://github.com/finos/legend/assets/59034910/8fc5be86-dd7a-4e72-95c5-764d931cfeed">
+
+3. Click on "Edit Workspace" to get started with Legend Studio.
+
+<img width="919" alt="image" src="https://github.com/finos/legend/assets/59034910/38348d33-727c-4e2f-916b-9025dd9268e7">
 
 You are all set! 
 
