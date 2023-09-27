@@ -7,7 +7,7 @@
 
 <img width="420" alt="image" src="https://github.com/finos/legend/assets/59034910/8333c509-ac23-4b0f-949e-8335aaaa74c6">
 
-3. Enter the code provided by the event organizer into the text box. You will usually find this code on a slide that is being shown, or a paper printout at your table. **You can skip this step if the link under #1 already contains the access code.**
+3. Enter the code provided by the event organizer into the text box. You will find a paper printout at your table.
 
 <img width="417" alt="image" src="https://github.com/finos/legend/assets/59034910/a6ceada3-8789-497a-9244-a930306d073e">
 
@@ -22,36 +22,25 @@
 
 <img width="1145" alt="image" src="https://github.com/finos/legend/assets/59034910/0f04f304-2222-430d-8ea9-024119d28c10">
 
+## Step 3: Type in "cloud formation" in the search bar at the top and click on the cloud formation tile.
 
-2. Go to the [Legend GitHub Website](https://github.com/finos/legend/tree/master/installers/ghc) in a new browser tab and click on the "Launch Stack" at the bottom of the page.
+<img width="1100" alt="image" src="https://github.com/finos/legend/assets/59034910/e8178386-a443-4f72-b475-9248d7ffb7c7">
 
-<img width="1568" alt="image" src="https://github.com/finos/legend/assets/59034910/b2166f9e-df27-4891-bd42-c2ef39cf2703">
+## Step 4: Click on "Legend" under stack name. 
 
-You will be taken to the Quick create stack page.
+<img width="1163" alt="image" src="https://github.com/finos/legend/assets/59034910/c87e9a37-c351-4399-ad8c-2a93c5362109">
 
-## Step 3: Setup Legend Workbench
-1. Acknowledge and click Create stack. 
+## Step 5: Navigate to the output tab and click on the Studio URL to launch the Legend Studio Workbench.
 
-<img width="1260" alt="image" src="https://github.com/finos/legend/assets/59034910/daa17dda-ec7a-4bf3-8d81-006e08d30eef">
-<img width="619" alt="image" src="https://github.com/finos/legend/assets/59034910/d923a9c6-dc24-492c-b254-17db392dc253">
+<img width="1169" alt="image" src="https://github.com/finos/legend/assets/59034910/d65ae54f-07f2-4f86-9ee2-98c6743e05e8">
 
-This takes a few minutes to complete.
-
-## Step 4: Launch Legend Workbench and begin exploration
-
-After the CloudFormation stack completes, you are now ready to launch the Legend Workbench URL. 
-
-1. Select outputs tab and click on Studio Url
-
-<img width="835" alt="image" src="https://github.com/finos/legend/assets/59034910/6f2c5d4f-77ed-4cd6-8f1a-81ac83fba071">
-
-## Step 5: Choose Legend project and create workspace
+## Step 6: Choose Legend project and create workspace
 
 1. Choose the _LegendStarterModel_ Legend project by clicking on the drop down.
 
 <img width="1459" alt="image" src="https://github.com/finos/legend/assets/59034910/60517280-e15d-44af-9f85-4b2f7a49d21b">
 
-2. Hit the "+" symbol to create a workspace to start working in Legend. You can give the workspace any name you want.
+2. Hit the "+" symbol to create a workspace to start working in Legend. You can give the workspace any name you want. Click on "Edit Workspace" to get started with Legend Studio.
 
 <img width="908" alt="image" src="https://github.com/finos/legend/assets/59034910/21c6704b-4bcb-492c-9cae-9505093a433a">
 <img width="767" alt="image" src="https://github.com/finos/legend/assets/59034910/8fc5be86-dd7a-4e72-95c5-764d931cfeed">
