@@ -88,7 +88,7 @@ Now, we will map our new _SurfaceTemperature _ Class to our data.
 2. Drag and drop the _SurfaceTemperature_ Class in the Mapping Editor (where also the other Classes are listed). Hit "Create" in the dialog that pops up.
 <img width="1076" alt="image" src="https://github.com/finos/legend/assets/59034910/affca50b-333f-49fb-b47e-f4f28a95c3ee">
 
-3. Navigate to the store package, and select the _SustainabilityStatisticsDatabase_. Drag the store into the source Editor on the right-hand side. Select the surface_temperature_change table from the drop down that appears.
+3. Navigate to the store package, and select the _SustainabilityStatisticsDatabase_. Make sure the _SurfaceTemperature_ Class is selected in the Mapping Editor (you should see a property and source panel). Now drag the store into the source panel on the right-hand side. Select the surface_temperature_change table from the drop down that appears.
 <img width="1408" alt="image" src="https://github.com/finos/legend/assets/59034910/59736411-774e-4e9e-8c82-276f5b5746cb">
 
 4. Drag and drop the columns of the surface temperature datasets (on the right) to the respective attributes (on the left). See screenshot for details.
